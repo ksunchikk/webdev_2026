@@ -1,7 +1,12 @@
 import { ShowCard } from "@/components/ShowCard";
 import { getShows } from "@/lib/api";
 
+function delay(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 export default async function ShowsPage() {
+  await delay(2000);
   const shows = await getShows();
   return (
     <section>

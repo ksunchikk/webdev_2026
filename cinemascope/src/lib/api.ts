@@ -1,4 +1,4 @@
-import { Show } from "@/types/show";
+import { CastPerson, Show } from "@/types/show";
 
 export class ApiError extends Error {
   status: number;
@@ -44,4 +44,13 @@ export async function getShow(id: string): Promise<Show | null> {
     throw new ApiError(response.status, "Не удалось загрузить сериал");
 
   return response.json();
+}
+
+
+export async function getCast(id: string): Promise<CastPerson[]> {
+  const response = await request(`/shows/${id}/cast`);
+  if (!response.ok)
+    throw new ApiError(response.status, "Не удалось загрузить каст");
+  const cast: CastPerson[] = await response.json();
+  return cast.slice(0, 8);
 }

@@ -1,5 +1,6 @@
 import { Show } from "@/types/show";
 import Link from "next/link";
+import  Image from "next/image";
 
 export function ShowCard({ show }: { show: Show }) {
   return (
@@ -7,7 +8,7 @@ export function ShowCard({ show }: { show: Show }) {
       <Link href={`/shows/${show.id}`} className="card-link">
         <div className="poster">
           {show.image ? (
-            <img src={show.image.medium} alt="" width={210} height={280} />
+            <Image src={show.image.medium} alt="" width={210} height={280} sizes="(max-width: 440px) 100vw, 210px" />
           ) : (
             <span>Нет постера</span>
           )}

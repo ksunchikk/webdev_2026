@@ -21,7 +21,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </nav>
         </header>
         <main className="container">{children}</main>
-        <footer className="footer">Данные</footer>
+        <footer className="footer">CinemaScope - c API <a href="https://api.tvmaze.com/">TV Maze</a> - 2026</footer>
       </body>
     </html>
   );

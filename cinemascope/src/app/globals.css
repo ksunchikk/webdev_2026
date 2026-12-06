@@ -204,3 +204,30 @@ h2 {
     max-width: 260px;
   }
 }
+
+.skeleton {
+  background: #474747
+}
+
+.skeleton-line {
+  height: 16px;
+  margin: 8px 0;
+  border-radius: 4px;
+  width: 85%;
+}
+
+.cast-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px
+}
+
+.cast-grid li {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 84px;;
+}

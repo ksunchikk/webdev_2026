@@ -21,3 +21,15 @@ export interface ShowSearchResult {
   scope: number;
   show: Show;
 }
+
+
+export interface CastPerson {
+  person: {
+    id: number;
+    name: string;
+  };
+  character: {
+    id: number;
+    name: string;
+  }
+}
